@@ -1,0 +1,13 @@
+.vs/
+**/bin/
+**/obj/
+*.dll
+*.exe
+*.pdb
+*.obj
+*.ilk
+*.exp
+*.lib
+*.dmp
+*.log
+*.user
